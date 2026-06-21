@@ -1,0 +1,42 @@
+{
+  "collaborators": [
+    {
+      "id": "matayoshi",
+      "name": "株式会社 又吉牧場",
+      "brand": "黒島アーサ牛",
+      "initial": {
+        "kana": "ま",
+        "alpha": "M"
+      },
+      "grid_image": "images/grid/matayoshi.png",
+      "detail_images": [
+        "images/detail/matayoshi-character.png",
+        "images/photos/matayoshi-worn-front.jpg",
+        "images/photos/matayoshi-worn-both.jpg"
+      ],
+      "intro": "沖縄県竹富町・黒島。人口より牛の数が多い「牛の島」で、家族みんなで牛と向き合う又吉牧場。役目を終えた母牛（経産牛）に、黒島の海で採れる特産の海藻「アーサ（あおさ）」を独自配合で与えて育てる、自家産ブランド「黒島アーサ牛」を手がけています。ミネラル豊富なアーサが育む、脂あっさり・うまみたっぷりの赤身。島の自然と、生産者の温かい想いが詰まった一頭です。",
+      "story": "弊社プロデューサーが、知人の紹介で出会ったのが又吉牧場でした。小さな家族経営でありながら、餌の配合から種付けまで独自の技術を磨き上げ、確かな一頭を育て続ける──その姿勢に強く惹かれました。チャムが「経産牛プロジェクト」を始めるきっかけとなった牧場であり、これからも又吉牧場とともに、八重山の畜産を盛り上げていきます。",
+      "instagram": "https://www.instagram.com/mataboku.hanshoku/",
+      "website": null
+    },
+    {
+      "id": "aguro",
+      "name": "あぐろ焙煎珈琲店",
+      "brand": null,
+      "initial": {
+        "kana": "あ",
+        "alpha": "A"
+      },
+      "grid_image": "images/grid/aguro.png",
+      "detail_images": [
+        "images/detail/aguro-design.png",
+        "images/photos/aguro-worn-stamp.jpg",
+        "images/photos/aguro-worn-skeleton.jpg"
+      ],
+      "intro": "那覇・久米の住宅街に佇む、自家焙煎珈琲の人気店。ネルドリップで一杯ずつ丁寧に淹れる、香り豊かなコーヒーが地元で長く愛されています。レトロで落ち着いた小さな店内には、豆へのこだわりが詰まった時間が流れます。沖縄のコーヒー文化を支える一軒との、うれしいコラボレーションです。",
+      "story": "弊社プロデューサーが一人の客として訪れ、その一杯の美味しさに惹かれて通ううちに、自然と縁が深まっていきました。仕入れにとどまらず焙煎まで自分たちの手で追求する、こだわりの一軒。沖縄では行列ができるほど親しまれている人気店です。これからも末永く、おいしいコーヒーの時間をともにしていけたら。そんな想いの込もったコラボレーションです。",
+      "instagram": "https://www.instagram.com/aguro_3_naha/",
+      "website": null
+    }
+  ]
+}

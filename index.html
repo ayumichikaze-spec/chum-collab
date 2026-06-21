@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>コラボTシャツ 100の出会い ｜ CHUM APARTMENT</title>
+  <meta name="description" content="チャムの100社コラボTシャツ企画。企業とのコラボが決まるたびに、1枚ずつTシャツが埋まっていきます。" />
+
+  <!-- OGP -->
+  <meta property="og:title" content="コラボTシャツ 100の出会い ｜ CHUM APARTMENT" />
+  <meta property="og:description" content="企業とのコラボが決まるたびに、1枚ずつTシャツが埋まっていきます。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://collab.chum-apt.net/" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="CHUM APARTMENT ホーム">
+      <img class="brand__mark" src="images/logo/chum-mark.png" alt="チャム 段ボールハウス型ロゴ" width="48" height="48" />
+      <span class="brand__words">
+        <span class="brand__name">Chum</span>
+        <span class="brand__sub">APARTMENT</span>
+      </span>
+    </a>
+
+    <nav class="site-nav" aria-label="メインナビゲーション">
+      <a href="#">ABOUT</a>
+      <a href="#">HOW TO</a>
+      <a href="#">COLLABORATORS</a>
+      <a class="site-nav__btn" href="https://news.chum-apt.net">NEWS</a>
+    </nav>
+  </header>
+
+  <!-- ===== Title block ===== -->
+  <section class="intro">
+    <div class="intro__counter" id="counter" aria-live="polite">COLLECTED 0 / 100</div>
+    <h1 class="intro__title">コラボTシャツ <span class="accent">100の出会い</span></h1>
+    <p class="intro__lead">企業とのコラボが決まるたびに、1枚ずつTシャツが埋まっていきます。</p>
+  </section>
+
+  <!-- ===== Initial filter bar ===== -->
+  <div class="filterbar" role="region" aria-label="頭文字フィルター">
+    <div class="filterbar__toggle" role="group" aria-label="かな・英字の切り替え">
+      <button type="button" class="mode-btn is-active" data-mode="kana">かな</button>
+      <button type="button" class="mode-btn" data-mode="alpha">A-Z</button>
+    </div>
+    <div class="filterbar__rows" id="filterRows"><!-- letters injected by JS --></div>
+    <button type="button" class="filter-all is-active" id="filterAll">すべて</button>
+  </div>
+
+  <!-- ===== Grid ===== -->
+  <main>
+    <div class="grid" id="grid" aria-label="コラボTシャツ 100枠グリッド"><!-- cells injected by JS --></div>
+  </main>
+
+  <!-- ===== Detail overlay (hash-routed) ===== -->
+  <div class="detail" id="detail" hidden>
+    <div class="detail__backdrop" data-close></div>
+    <article class="detail__panel" role="dialog" aria-modal="true" aria-labelledby="detailName">
+      <button type="button" class="detail__close" data-close aria-label="閉じて一覧に戻る">×</button>
+      <div class="detail__body" id="detailBody"><!-- injected by JS --></div>
+      <a class="detail__back" href="#" data-close>← 一覧に戻る</a>
+    </article>
+  </div>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <p class="site-footer__thanks">Thank you!</p>
+    <p class="site-footer__bird" aria-hidden="true">𓅪</p>
+    <p class="site-footer__msg">これからも、たくさんの「うれしい」コラボをお楽しみに！</p>
+    <img class="site-footer__mark" src="images/logo/chum-mark.png" alt="チャム 段ボールハウス型ロゴ" width="56" height="56" loading="lazy" />
+    <p class="site-footer__legal">
+      <span>© CHUM APARTMENT INC.</span>
+      <a href="#">PRIVACY POLICY</a>
+      <a href="#">CONTACT</a>
+    </p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
